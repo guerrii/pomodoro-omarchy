@@ -1,0 +1,17 @@
+# Editor and QML tooling
+.idea/
+.vscode/
+.qmlls.ini
+*.qmlc
+*.jsc
+*.swp
+*~
+
+# Local configuration, backups and release archives
+.env
+.env.*
+*.bak
+*.log
+.DS_Store
+/pomodoro-omarchy*.zip
+/pomodoro-omarchy*.tar.gz

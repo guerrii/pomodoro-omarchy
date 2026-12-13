@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "guerrii.pomodoro",
+  "name": "Pomodoro",
+  "author": "guerrii",
+  "version": "1.3.0",
+  "description": "A focus timer with presets and custom breaks",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "PomodoroWidget.qml" },
+  "barWidget": {
+    "displayName": "Pomodoro",
+    "description": "Hover to reveal the icon, then click to open the controls",
+    "category": "Time",
+    "allowMultiple": false,
+    "defaultSection": "centerBegin",
+    "schema": [
+      { "key": "focusMinutes", "type": "integer", "label": "Focus (minutes)", "min": 1, "max": 99, "step": 1, "defaultValue": 25 },
+      { "key": "shortMinutes", "type": "integer", "label": "Break (minutes)", "min": 1, "max": 99, "step": 1, "defaultValue": 5 },
+      { "key": "alwaysShow", "type": "boolean", "label": "Show the timer icon when idle", "defaultValue": false }
+    ]
+  }
+}
